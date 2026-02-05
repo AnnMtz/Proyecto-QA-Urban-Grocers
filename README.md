@@ -9,6 +9,8 @@ Tras nuevas actualizaciones sobre cómo la plataforma maneja los kits y los serv
 2. Realicé pruebas manuales pruebas manuales de la API usando POSTMAN, enviando solicitudes HTTP GET, POST, PUT y DELETE, con distintos cuerpos válidos e inválidos, para verificar:
 
    - Respuestas del servidor (códigos de estado HTTP)
+     <img width="1302" height="805" alt="postman" src="https://github.com/user-attachments/assets/07c113a6-307e-4936-afc6-2c4d5683ada8" />
+
    - Mensajes de error apropiados
    - Validación de campos requeridos
    - Integridad de datos en respuestas JSON
